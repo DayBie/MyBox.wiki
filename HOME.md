@@ -1,2 +1,2 @@
 Welcome to the MyBox wiki!
-# 흠....
+# 2022.06 GITHUB 가입
